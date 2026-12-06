@@ -33,7 +33,7 @@ O navegador abre a página da Cloudflare para autorizar o Wrangler. O token fica
 pnpm cf:deploy
 ```
 
-O comando gera o site (`pnpm build`) e publica o Worker com os arquivos do site. Na primeira vez, o Wrangler pode pedir para escolher o subdomínio `workers.dev` da sua conta. No fim, ele mostra o endereço, no formato `https://village-flood.SEU-SUBDOMINIO.workers.dev`.
+O comando gera o site (`pnpm build`) e publica o Worker com os arquivos do site. Na primeira vez, o Wrangler pode pedir para escolher o subdomínio `workers.dev` da sua conta. No fim, ele mostra o endereço, no formato `https://enchentenavila.SEU-SUBDOMINIO.workers.dev`.
 
 ## 3. Conferir
 
@@ -41,7 +41,7 @@ O comando gera o site (`pnpm build`) e publica o Worker com os arquivos do site.
 2. Crie uma sala online e entre por outro aparelho (código, link ou QR code).
 3. Abra a mesa na TV e jogue um turno pelo celular.
 4. No celular instalado, ligue o modo avião e confira que "Jogar neste aparelho" continua funcionando.
-5. No painel da Cloudflare (Workers e Pages → village-flood → Configurações), confira que os registros ("Workers Logs" ou "Observability") estão desligados. O projeto já publica com `observability` desligado, para não guardar dados de quem joga.
+5. No painel da Cloudflare (Workers e Pages → enchentenavila → Configurações), confira que os registros ("Workers Logs" ou "Observability") estão desligados. O projeto já publica com `observability` desligado, para não guardar dados de quem joga.
 
 ## Atualizar à mão
 
@@ -63,7 +63,7 @@ pnpm --filter @village-flood/server exec wrangler rollback
 
 ## Domínio próprio (opcional)
 
-Se você tiver um domínio na Cloudflare, adicione-o no painel: Workers e Pages → village-flood → Configurações → Domínios e rotas → Adicionar → Domínio personalizado. O endereço `workers.dev` continua funcionando.
+Se você tiver um domínio na Cloudflare, adicione-o no painel: Workers e Pages → enchentenavila → Configurações → Domínios e rotas → Adicionar → Domínio personalizado. O endereço `workers.dev` continua funcionando.
 
 ## Publicação automática pelo GitHub
 
@@ -79,7 +79,9 @@ Como acompanhar: aba **Actions** do repositório → workflow **Deploy**. Se os 
 
 ## Padrão de nomes para vários jogos na mesma conta
 
-O endereço é `NOME-DO-WORKER.SUBDOMINIO-DA-CONTA.workers.dev`. Use um subdomínio de conta neutro (o seu "estúdio", não o nome de um jogo) e o nome de cada jogo no `name` do `wrangler.jsonc` (aqui, `village-flood`). Trocar o subdomínio da conta muda o endereço de todos os Workers dela de uma vez.
+O endereço é `NOME-DO-WORKER.SUBDOMINIO-DA-CONTA.workers.dev`. Use um subdomínio de conta neutro (o seu "estúdio", não o nome de um jogo) e o nome de cada jogo no `name` do `wrangler.jsonc` (aqui, `enchentenavila`). Trocar o subdomínio da conta muda o endereço de todos os Workers dela de uma vez.
+
+**Trocar o nome do Worker** muda o endereço só deste jogo, mas a Cloudflare trata o nome novo como outro Worker: ele nasce com as salas vazias, o antigo continua no ar até ser apagado no painel (Workers e Pages → nome antigo → Configurações → Excluir), e quem instalou o app pelo endereço antigo precisa abrir o novo e instalar de novo. Em 06/12/2026, o Worker passou de `village-flood` para `enchentenavila`, a pedido do dono do projeto.
 
 ## O que o projeto já cuida
 
