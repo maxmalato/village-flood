@@ -2,7 +2,9 @@
 // credenciais ficam no painel da Cloudflare, no `wrangler secret` ou nos segredos do GitHub Actions.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
-  "name": "village-flood",
+  // Nome do Worker = primeira parte do endereço público (enchentenavila.SUBDOMINIO.workers.dev).
+  // Trocar o nome cria um Worker novo na Cloudflare (salas vazias); o antigo fica até ser apagado.
+  "name": "enchentenavila",
   "main": "src/index.ts",
   "compatibility_date": "2026-11-01",
   // Sem telemetria do Wrangler (privacidade)
