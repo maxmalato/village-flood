@@ -272,6 +272,11 @@ Registrada para depois que a v1 estiver finalizada. Ideia: cada carta de chuva t
 
 Decisão nova entra no topo, com data e motivo.
 
+### 06/12/2026: endereço público com o nome do jogo em português
+
+- **Decisão:** o Worker da Cloudflare passa de `village-flood` para `enchentenavila`; o endereço público fica `https://enchentenavila.codemalato.workers.dev`. Os nomes no código, pastas e pacotes continuam em inglês (`village-flood`).
+- **Motivo:** pedido do dono do projeto: o endereço é o que as pessoas veem e digitam, então segue o nome do jogo. A Cloudflare trata o nome novo como outro Worker (salas vazias e app instalado de novo); o Worker antigo é apagado no painel depois que o novo estiver no ar.
+
 ### 24/11/2026: contagem até o bot assumir e "Enquanto você estava fora"
 
 - **Decisão:** (1) quando alguém cai na própria vez, todos os aparelhos (e a TV da mesa) mostram "Fulano está sem conexão. O bot assume a vez em 0:15", contando até o bot assumir; se a pessoa caiu fora da vez, a mensagem diz que o bot assume se ela não voltar até a próxima vez. O servidor manda quanto falta (não a hora), e cada aparelho conta sozinho, para não depender do relógio de cada um; a contagem não é anunciada a cada segundo para leitores de tela (o aviso da queda já é); (2) quem volta para a sala vê o cartão "Enquanto você estava fora": de que turno a que turno, quanto o rio subiu e quantos moradores foram salvos ou ilhados. O aparelho guarda só um retrato da partida (código da sala, turno, nível, salvos e ilhados), nada pessoal.
